@@ -6,5 +6,7 @@ jobs:
   branch:
     runs-on: "ubuntu-latest"
     steps:
-      - name: testing branch
+      - name: testing environment variable github ref
         run: echo "This branch ran this $GITHUB_REF"
+      - name: testing environemnt variable github repo
+        run: echo "This owner is $GITHUB_REPOSITORY"
