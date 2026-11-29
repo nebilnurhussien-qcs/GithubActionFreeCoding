@@ -1,0 +1,10 @@
+on:
+  workflow_dispatch:
+
+
+jobs:
+  branch:
+    runs-on: "ubuntu-latest"
+    steps:
+      - name: testing branch
+        run: echo "This branch ran this $GITHUB_REF"
